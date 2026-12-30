@@ -1,0 +1,57 @@
+name: Validation report
+description: "You followed a guide on a setup the maintainer cannot test. Say what happened."
+labels: ["needs-validation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Validation reports are the most useful way to help. Failures are as welcome as successes.
+        The maintainer repeats the check independently before relying on it. Do not attach files or code.
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and version
+      placeholder: "Arch Linux, Ubuntu 24.04, ..."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Runtime and game versions"
+      description: "Proton or Wine version, Steam or GOG through Heroic, mod and its version, release you used"
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Guide followed
+      options:
+        - "Install guide"
+        - "Choosing and managing modules"
+        - "Troubleshooting"
+        - "Developer guides or example module"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: ran
+    attributes:
+      label: What you did
+      description: The steps, in order.
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Worked
+        - Partly worked
+        - Failed
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Details and output
+      description: Output for anything that failed or looked wrong, and anything surprising.

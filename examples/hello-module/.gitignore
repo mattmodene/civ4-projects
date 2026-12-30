@@ -1,0 +1,4 @@
+# Downloaded loader release, build output and staged output
+.loader/
+build/
+stage/

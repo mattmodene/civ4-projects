@@ -1,0 +1,33 @@
+name: Guide problem
+description: "A guide here is wrong, unclear, missing something or has a broken link."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is for the guides in this repository. Problems with the loader, the manager or a fix module go to that project's own issues (see CONTRIBUTING.md).
+        Pull requests and attached code are not accepted; describe the problem in words.
+        Do not attach game or mod files, dumps or PDB files. Report security problems privately (see SECURITY.md).
+  - type: input
+    id: page
+    attributes:
+      label: Page and step
+      placeholder: "docs/users/install.md, step 7"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What is wrong
+      description: What the guide says, and what you saw. Include the exact message if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you think it should say
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: "Linux distribution, Steam or GOG through Heroic, Proton or Wine version, mod, and the release you used"

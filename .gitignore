@@ -1,0 +1,17 @@
+# Never commit game or mod files, dumps, symbol maps or raw signatures
+*.dmp
+*.mdmp
+*.pdb
+*.pdbmap
+*.sig
+*.rawsig
+*.log
+
+# Build outputs
+.toolchain/
+build/
+out/
+stage/
+*.o
+*.dll
+*.exe

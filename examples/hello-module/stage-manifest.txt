@@ -1,0 +1,5 @@
+# What `make check` reads to find the module (the loader kit's tools/check-sidecars.py).
+# Lines are `kind source destination-in-the-stage`. tools/stage.sh stages the same files.
+file    build/hello-module.dll            civ4ml/modules/hello-module.dll
+sidecar module/hello-module.module.ini    civ4ml/modules/hello-module.module.ini
+config  module/hello-module.ini           civ4ml/civ4ml.ini
